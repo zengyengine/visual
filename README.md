@@ -19,10 +19,10 @@ Status: initial version (`0.1.0`). Tested with Zig `0.17.1` and the Zengy revisi
 ## Install
 
 ```sh
-zig fetch --save=zengy_visual git+https://github.com/zengyengine/visual#COMMIT
+zig fetch --save=zengy_visual git+https://github.com/zengyengine/visual#95009299748d3415c35c24d0a95f418f5c46dd38
 ```
 
-Replace `COMMIT` with the immutable revision you intend to use.
+That revision is the initial published commit. Pin a later commit explicitly when you adopt one.
 
 `build.zig` of your project:
 
