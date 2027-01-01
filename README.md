@@ -204,7 +204,7 @@ zig build test --summary all
 zig build test-plugin
 ```
 
-`zig build test` runs the unit tests and the headless examples. Plugin tests run when the Zengy dependency resolves. The algorithm modules do not need a window or a GPU.
+`zig build test` runs the unit tests and the headless examples. The Zengy plugin and visual examples are opt-in with `-Dwith-zengy=true`; plain module imports and headless tests do not resolve the SDK. The algorithm modules do not need a window or a GPU.
 
 ## Limits and notes
 
